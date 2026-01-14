@@ -2,7 +2,7 @@
 
  Halo, Saya Hayu Kurniawan 👋
 
-Fullstack Developer yang berspesialisasi dalam teknologi web modern dan sistem backend.
+Head Of IT Management di @PT. Prana Argentum 
 
 🔧 Tech Stack
 
