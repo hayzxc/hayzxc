@@ -2,7 +2,7 @@
 
  Halo, Saya Hayu Kurniawan 👋
 
-Head Of IT Management di @PT. Prana Argentum 
+Head Of IT Management di @PT. Prana Argentum And Fullstack Engineer
 
 🔧 Tech Stack
 
