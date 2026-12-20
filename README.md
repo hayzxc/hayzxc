@@ -1,44 +1,28 @@
- Hi there! 👋
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hayzxc"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=hayzxc&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=hayzxc&mode=dark&v=2026-11-11" width="100%" alt="hayu's code pet" />
+</picture></a>
 
- Halo, Saya Hayu Kurniawan 👋
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-Head Of IT Management di @PT. Prana Argentum And Fullstack Engineer
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=hayzxc&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=hayzxc&mode=dark&v=2026-11-11" width="100%" alt="About hayu: Frontend or full-stack engineer" />
+</picture>
 
-🔧 Tech Stack
+<a href="https://github.com/hayzxc/CLERP"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=hayzxc&i=0&r=CLERP&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=hayzxc&i=0&r=CLERP&mode=dark&v=2026-11-11" width="49%" alt="CLERP: " /></picture></a> <a href="https://github.com/hayzxc/E-Invoice"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=hayzxc&i=1&r=E-Invoice&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=hayzxc&i=1&r=E-Invoice&mode=dark&v=2026-11-11" width="49%" alt="E-Invoice: E-invoice" /></picture></a>
+<a href="https://github.com/hayzxc/Sticky-Dot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=hayzxc&i=2&r=Sticky-Dot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=hayzxc&i=2&r=Sticky-Dot&mode=dark&v=2026-11-11" width="49%" alt="Sticky-Dot: extensi chrome yang berguna untuk menambahkan notepad setiap satu website tertentu. " /></picture></a> <a href="https://github.com/hayzxc/Draft-3.0"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=hayzxc&i=3&r=Draft-3.0&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=hayzxc&i=3&r=Draft-3.0&mode=dark&v=2026-11-11" width="49%" alt="Draft-3.0: " /></picture></a>
 
-Frontend
-- TypeScript - JavaScript dengan type system untuk aplikasi scalable
-- React - Membangun antarmuka pengguna yang dinamis dan interaktif
-- Tailwind CSS - Framework CSS utility-first untuk pengembangan UI yang cepat
-- Next.js - Framework React fullstack
-- Vite - Build tool dan dev server yang cepat
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=hayzxc&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=hayzxc&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, TypeScript, Go, CSS, Blade, PHP" />
+</picture>
 
-Backend
-- Go (Golang) - Backend service dan API performa tinggi
-- Node.js - JavaScript runtime untuk pengembangan server-side
-- PostgreSQL - Manajemen database relasional
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=hayzxc&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=hayzxc&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-Tools & Lainnya
-- **Git** - Version control
-- **AWS/GCP** - Platform cloud
-- **REST/GraphQL** - Desain dan pengembangan API
+<a href="https://github.com/hayzxc">GitHub</a>
 
-🚀 Sedang Mengerjakan
-- Membangun aplikasi web scalable dengan **React + TypeScript**
-- Mengembangkan API performa tinggi menggunakan **Golang**
-- Mengeksplorasi arsitektur microservices dan containerization
-- Berkontribusi pada proyek open-source
-
-📊 GitHub Stats
-![Hayu's GitHub stats](https://github-readme-stats.vercel.app/api?username=hayzxc&show_icons=true&theme=dark)
-
-
-
-
-🌟 Proyek Unggulan
-Berikut adalah beberapa proyek notable saya yang mendemonstrasikan pengembangan fullstack:
-
-🔗 Hubungi Saya:
-- Email: [Kurniawanhay@gmail.com](mailto:Kurniawanhay@gmail.com)
----
-*"Membangun masa depan, satu commit pada satu waktu"* 🚀
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hayzxc">GitSkins</a></sub>
